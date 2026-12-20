@@ -4,7 +4,7 @@ TITLE Parking Lot Ticketing and Fee Calculator
 ; 
 ; Antolin, Anicah Kim
 ; Bon, Armon Andrei
-; Montales, Mitch N.
+; Montales, Mitch
 ;   
 
 
