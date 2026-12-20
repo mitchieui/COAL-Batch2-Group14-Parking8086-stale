@@ -2,6 +2,8 @@ TITLE Parking Lot Ticketing and Fee Calculator
 ; COAL Batch 2 (Group 14)
 ; Parking Lot Ticketing and Fee Calculator
 ; 
+; Antolin, Anicah Kim
+; Bon, Armon Andrei
 ; Montales, Mitch N.
 ;   
 
