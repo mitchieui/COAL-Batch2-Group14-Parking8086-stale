@@ -4,9 +4,9 @@
 
 | Name | Role / Contribution |
 | :--- | :--- |
-| Antolin, Anicah Kim | *(e.g., Lead Developer / Checkout & Fee Logic)* |
-|Bon, Armon Andrei  | *(e.g., Vehicle Entry & Slot Map Subroutines)* |
-| Montales, Mitch  | *(e.g., Search, Reporting & Documentation)* |
+| Antolin, Anicah Kim | *(insert here)* |
+|Bon, Armon Andrei  | *(insert here)* |
+| Montales, Mitch  | *(insert here)* |
 
 ---
 
@@ -153,7 +153,7 @@ SLOT  STATUS      TICKET   PLATE      TYPE    ENTRY
 ===========================================================
 ```
 
-## 📦 Submission Requirements
+## Submission Requirements
 
 Package the following into `Lastname_Firstname_Parking8086.zip`:
 
