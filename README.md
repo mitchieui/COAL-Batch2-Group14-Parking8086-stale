@@ -12,15 +12,6 @@
 
 A console-based Parking Lot Ticketing & Fee Calculator written in **Intel 8086 Assembly Language** for the **emu8086 Microprocessor Emulator**. This system manages vehicle entries, slot occupancy, vehicle classification rates, elapsed parking duration calculations, overnight surcharges, and daily revenue reporting entirely in memory using low-level x86 instructions and DOS/BIOS interrupts.
 
-## Table of Contents
-
-- [Members](#-members)
-- [Features](#-features)
-- [Rate & Fee Structure](#-rate--fee-structure)
-- [Data Structures (Memory Layout)](#-data-structures-memory-layout)
-- [How to Run](#-how-to-run)
-- [Sample Console Outputs](#-sample-console-outputs)
-- [Submission Requirements](#-submission-requirements)
 
 ## Features
 
@@ -153,11 +144,3 @@ SLOT  STATUS      TICKET   PLATE      TYPE    ENTRY
 ===========================================================
 ```
 
-## Submission Requirements
-
-Package the following into `Lastname_Firstname_Parking8086.zip`:
-
-- **Source Code (`.asm`)**: Cleanly formatted, modular, and thoroughly commented.
-- **Technical Documentation (`.pdf`)**:
-  - System Flowchart (main menu and subroutines).
-  - Sample Test Cases (emu8086 screenshots for entry, same-day & overnight checkout, full-lot rejection, and live slot map).
